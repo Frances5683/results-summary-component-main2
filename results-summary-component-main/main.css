@@ -9,11 +9,11 @@ body{
 .sec1{
     margin-left: 350px;
     gap: 0px;
-    height: 80vh;
+    height: 85vh;
     padding-left: 40px;
     width: 300px;
     border-radius: 30px;
-    margin-top: 100px;
+    margin-top: 50px;
     background-image: linear-gradient( hsl(252, 100%, 67%), hsl(241, 81%, 54%) );
 }
 
@@ -26,6 +26,7 @@ body{
 }
 
 .sec1b{
+    cursor: pointer;
     background-image: linear-gradient(hsla(256, 72%, 46%, 1),  hsla(241, 72%, 46%, 0));
     width: 180px;
     height: 28vh;
@@ -61,38 +62,24 @@ body{
     font-weight: bold;
 }
 
-.sec1d h3{
+.sec1d p{
     font-size: 16px;
     font-family: Arial, "Helvetica Neue", Helvetica, sans-serif;
     padding-left: 20px;
     padding-right: 20px;
-    color: white;  
-}
-
-.sec1d h4{
-    font-size: 16px;
-    font-family: Arial, "Helvetica Neue", Helvetica, sans-serif;
-    padding-left: 20px;
-    padding-right: 20px;
-    color: white;  
-}
-
-.sec1d h5{
-    font-size: 16px;
-    font-family: Arial, "Helvetica Neue", Helvetica, sans-serif;
-    padding-left: 20px;
-    padding-right: 20px;
-    color: white;  
+    color: white;
+    word-break: break-all;  
+    word-spacing: 2px;
 }
 
 .sec2{
     background-color:hsl(221, 100%, 96%);
     margin-left: 5px;
     gap: 0px;
-    height: 80vh;
+    height: 85vh;
     width: 350px;
     border-radius: 30px;
-    margin-top: 100px;
+    margin-top: 50px;
 }
 
 .sec2 h1{
@@ -103,6 +90,290 @@ body{
 }
 
 .sec2a{
+    display: flex;
+    width: 300px;
+    background-color:  hsl(0, 62%, 82%);
+    margin-bottom: 20px;
+    margin-left: 25px;
+    height: 8vh;
+    border-radius: 10px;
+    cursor: pointer;
+}
+
+.sec2a img{
+    padding-right: 2px;
+    height: 4vh;
+    padding-top: 15px;
+    padding-left: 10px;
+}
+
+.sec2a h3{
+    color:  hsl(0, 100%, 67%);
+    font-size: 14px;
+   padding-top: 8px;
+    font-family: Arial, "Helvetica Neue", Helvetica, sans-serif;
+}
+
+.sec2a h4{
+    font-size: 14px;
+    color: black;
+    font-family: Arial, "Helvetica Neue", Helvetica, sans-serif;
+    padding-top: 6px;
+    padding-left: 140px;
+    font-weight: bold;
+}
+
+.sec2a h5{
+    font-size: 14px;
+    color: gray;
+    font-family: Arial, "Helvetica Neue", Helvetica, sans-serif;
+    padding-top: 1px;
+    font-weight:bold;
+}
+
+.sec2b{
+    display: flex;
+    width: 300px;
+    margin-bottom: 20px;
+    background-color: hsl(39, 65%, 78%) ;
+    margin-left: 25px;
+    height: 8vh;
+    border-radius: 10px;
+    cursor: pointer;
+}
+
+.sec2b img{
+    padding-right: 2px;
+    height: 4vh;
+    padding-top: 15px;
+    padding-left: 10px;
+}
+
+.sec2b h3{
+    color:  hsl(39, 100%, 56%);
+    font-size: 14px;
+   padding-top: 8px;
+    font-family: Arial, "Helvetica Neue", Helvetica, sans-serif;
+}
+
+.sec2b h4{
+    font-size: 14px;
+    color: black;
+    font-family: Arial, "Helvetica Neue", Helvetica, sans-serif;
+    padding-top: 6px;
+    padding-left: 147px;
+    font-weight: bold;
+}
+
+.sec2b h5{
+    font-size: 14px;
+    color: grey;
+    font-family: Arial, "Helvetica Neue", Helvetica, sans-serif;
+    padding-top: 1px;
+    font-weight:bold;
+}
+
+.sec2c{
+    display: flex;
+    width: 300px;
+    background-color: hsl(166, 78%, 82%) ;
+    margin-bottom: 20px;
+    margin-left: 25px;
+    height: 8vh;
+    border-radius: 10px;
+    cursor: pointer;
+}
+
+.sec2c img{
+    padding-right: 2px;
+    height: 4vh;
+    padding-top: 15px;
+    padding-left: 10px;
+}
+
+.sec2c h3{
+    color: hsl(166, 100%, 37%);
+    font-size: 14px;
+   padding-top: 8px;
+    font-family: Arial, "Helvetica Neue", Helvetica, sans-serif;
+}
+
+.sec2c h4{
+    font-size: 14px;
+    color: black;
+    font-family: Arial, "Helvetica Neue", Helvetica, sans-serif;
+    padding-top: 6px;
+    padding-left: 158px;
+    font-weight: bold;
+}
+
+.sec2c h5{
+    font-size: 14px;
+    color: grey;
+    font-family: Arial, "Helvetica Neue", Helvetica, sans-serif;
+    padding-top: 1px;
+    font-weight:bold;
+}
+
+.sec2d{
+    display: flex;
+    width: 300px;
+    margin-bottom: 20px;
+    margin-left: 25px;
+    height: 8vh;
+    background-color: hsl(241, 100%, 89%);
+    border-radius: 10px;
+    cursor: pointer;
+}
+
+.sec2d img{
+    padding-right: 2px;
+    height: 4vh;
+    padding-top: 17px;
+    padding-left: 10px;
+}
+
+.sec2d h3{
+    color:  hsl(234, 85%, 45%);
+    font-size: 14px;
+   padding-top: 8px;
+    font-family: Arial, "Helvetica Neue", Helvetica, sans-serif;
+}
+
+.sec2d h4{
+    font-size: 14px;
+    color: black;
+    font-family: Arial, "Helvetica Neue", Helvetica, sans-serif;
+    padding-top: 6px;
+    padding-left: 159.5px;
+    font-weight: bold;
+}
+
+.sec2d h5{
+    font-size: 14px;
+    color: gray;
+    font-family: Arial, "Helvetica Neue", Helvetica, sans-serif;
+    padding-top: 1px;
+    font-weight:bold;
+}
+
+.sec2 button{
+    width: 280px;
+    margin-left: 25px;
+    margin-top: 50px;
+    color: white;
+    height: 7vh;
+    font-family: Arial, "Helvetica Neue", Helvetica, sans-serif;
+    font-size: 18px;
+    background-color:  hsl(224, 30%, 27%);
+    border-radius: 20px;
+    cursor: pointer;
+    border: 1px solid  hsl(224, 30%, 27%);
+}
+
+/* for mobiles */
+@media(width:375px){
+    body{
+      background-color:rgb(180, 228, 225);
+    }
+
+   .sec1{
+        margin-left: 20px;
+        gap: 0px;
+        height: 85vh;
+        padding-left: 40px;
+        width: 300px;
+        border-radius: 30px;
+        margin-top: 100px;
+        background-image: linear-gradient( hsl(252, 100%, 67%), hsl(241, 81%, 54%) );
+    }
+
+    .sec1a h1{
+        font-family: Arial, "Helvetica Neue", Helvetica, sans-serif;
+        font-size: 30px;
+        color: white;
+        margin-left: 40px;
+        margin-bottom: 10px;
+    }
+
+    .sec1b{
+        background-image: linear-gradient(hsla(256, 72%, 46%, 1),  hsla(241, 72%, 46%, 0));
+        width: 180px;
+        height: 28vh;
+        border-radius: 200px;
+        margin-left: 38px;
+        margin-top: 10px;
+    }
+
+    .sec1b h1{
+        color: white;
+        font-family: Arial, "Helvetica Neue", Helvetica, sans-serif;
+        font-size:62px ;
+        padding-left: 55px;
+        padding-top: 40px;
+        margin-bottom: 10px;
+    }
+
+    .sec1b h3{
+        color:white ;
+        font-size: 18px;
+        font-family: Arial, "Helvetica Neue", Helvetica, sans-serif;
+        padding-left: 65px;
+        padding-bottom: 100px;
+        /* padding-top: 10px; */
+    }
+
+    .sec1c h1{
+        color: white;
+        font-family: Arial, "Helvetica Neue", Helvetica, sans-serif;
+        font-size:30px ;
+        padding-left: 80px;
+        padding-top: 10px;
+        font-weight: bold;
+    }
+
+    .sec1d h3{
+        font-size: 16px;
+        font-family: Arial, "Helvetica Neue", Helvetica, sans-serif;
+        padding-left: 20px;
+        padding-right: 20px;
+        color: white;  
+    }
+
+    .sec1d h4{
+        font-size: 16px;
+        font-family:'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+        padding-left: 35px;
+        padding-right: 20px;
+        color: white;  
+    }
+
+    .sec1d h5{
+        font-size: 16px;
+        font-family: Arial, "Helvetica Neue", Helvetica, sans-serif;
+        padding-left: 98px;
+        padding-right: 20px;
+        color: white;  
+    }
+
+    .sec2{
+        background-color:hsl(221, 100%, 96%);
+        margin-left: 5px;
+        gap: 0px;
+        height: 85vh;
+        width: 350px;
+        border-radius: 30px;
+        margin-top: 100px;
+    }
+
+    .sec2 h1{
+        font-family: Arial, "Helvetica Neue", Helvetica, sans-serif;
+        color: black;
+        font-size: 30px;
+        padding-left: 20px;
+    }
+
+    .sec2a{
     display: flex;
     width: 280px;
     color:  hsl(0, 0%, 100%);
@@ -146,7 +417,7 @@ body{
     display: flex;
     width: 280px;
     margin-bottom: 20px;
-    color:  hsl(0, 0%, 100%);
+    color:  hsl(39, 89%, 74%);
     margin-left: 25px;
     height: 8vh;
     border-radius: 10px;
@@ -210,7 +481,7 @@ body{
     color: black;
     font-family: Arial, "Helvetica Neue", Helvetica, sans-serif;
     padding-top: 5px;
-    padding-left: 159px;
+    padding-left: 158px;
     font-weight: bold;
 }
 
@@ -250,7 +521,7 @@ body{
     color: black;
     font-family: Arial, "Helvetica Neue", Helvetica, sans-serif;
     padding-top: 5px;
-    padding-left: 157px;
+    padding-left: 159.5px;
     font-weight: bold;
 }
 
@@ -275,3 +546,4 @@ body{
     border: 1px solid  hsl(224, 30%, 27%);
 }
 
+}
