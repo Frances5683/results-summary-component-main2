@@ -170,7 +170,7 @@ body{
     color: black;
     font-family: Arial, "Helvetica Neue", Helvetica, sans-serif;
     padding-top: 5px;
-    padding-left: 145px;
+    padding-left: 147px;
     font-weight: bold;
 }
 
@@ -210,7 +210,7 @@ body{
     color: black;
     font-family: Arial, "Helvetica Neue", Helvetica, sans-serif;
     padding-top: 5px;
-    padding-left: 155px;
+    padding-left: 159px;
     font-weight: bold;
 }
 
@@ -265,7 +265,7 @@ body{
 .sec2 button{
     width: 280px;
     margin-left: 25px;
-    margin-top: 20px;
+    margin-top: 50px;
     color: white;
     height: 7vh;
     font-family: Arial, "Helvetica Neue", Helvetica, sans-serif;
@@ -274,3 +274,4 @@ body{
     border-radius: 20px;
     border: 1px solid  hsl(224, 30%, 27%);
 }
+
