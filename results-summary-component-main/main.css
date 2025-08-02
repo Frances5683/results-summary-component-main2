@@ -293,14 +293,18 @@ body{
       background-color:rgb(180, 228, 225);
     }
 
+    .seca{
+        display: block;
+    }
+
    .sec1{
         margin-left: 20px;
         gap: 0px;
-        height: 85vh;
+        height: 87vh;
         padding-left: 40px;
-        width: 300px;
+        width: 280px;
         border-radius: 30px;
-        margin-top: 100px;
+        margin-top: 50px;
         background-image: linear-gradient( hsl(252, 100%, 67%), hsl(241, 81%, 54%) );
     }
 
@@ -310,11 +314,12 @@ body{
         color: white;
         margin-left: 40px;
         margin-bottom: 10px;
+        padding-top: 30px;
     }
 
     .sec1b{
         background-image: linear-gradient(hsla(256, 72%, 46%, 1),  hsla(241, 72%, 46%, 0));
-        width: 180px;
+        width: 160px;
         height: 28vh;
         border-radius: 200px;
         margin-left: 38px;
@@ -324,9 +329,9 @@ body{
     .sec1b h1{
         color: white;
         font-family: Arial, "Helvetica Neue", Helvetica, sans-serif;
-        font-size:62px ;
-        padding-left: 55px;
-        padding-top: 40px;
+        font-size:55px ;
+        padding-left: 50px;
+        padding-top: 30px;
         margin-bottom: 10px;
     }
 
@@ -334,7 +339,7 @@ body{
         color:white ;
         font-size: 18px;
         font-family: Arial, "Helvetica Neue", Helvetica, sans-serif;
-        padding-left: 65px;
+        padding-left: 60px;
         padding-bottom: 100px;
         /* padding-top: 10px; */
     }
@@ -374,12 +379,12 @@ body{
 
     .sec2{
         background-color:hsl(221, 100%, 96%);
-        margin-left: 5px;
+        margin-left: 20px;
         gap: 0px;
         height: 85vh;
-        width: 350px;
+        width: 330px;
         border-radius: 30px;
-        margin-top: 100px;
+        margin-top: 5px;
     }
 
     .sec2 h1{
@@ -387,22 +392,24 @@ body{
         color: black;
         font-size: 30px;
         padding-left: 20px;
+        padding-top: 20px;
     }
 
     .sec2a{
     display: flex;
-    width: 280px;
+    width: 290px;
     color:  hsl(0, 0%, 100%);
     margin-bottom: 20px;
     margin-left: 25px;
-    height: 8vh;
+    height: 9vh;
     border-radius: 10px;
+    cursor: pointer;
 }
 
 .sec2a img{
     padding-right: 2px;
     height: 4vh;
-    padding-top: 15px;
+    padding-top: 17px;
 }
 
 .sec2a h3{
@@ -423,7 +430,7 @@ body{
 
 .sec2a h5{
     font-size: 14px;
-    color: lightgrey;
+    color: grey;
     font-family: Arial, "Helvetica Neue", Helvetica, sans-serif;
     padding-top: 1px;
     font-weight:bold;
@@ -431,18 +438,19 @@ body{
 
 .sec2b{
     display: flex;
-    width: 280px;
+    width: 290px;
     margin-bottom: 20px;
     color:  hsl(39, 89%, 74%);
     margin-left: 25px;
-    height: 8vh;
+    height: 8.5vh;
     border-radius: 10px;
+    cursor: pointer;
 }
 
 .sec2b img{
     padding-right: 2px;
     height: 4vh;
-    padding-top: 15px;
+    padding-top: 17px;
 }
 
 .sec2b h3{
@@ -456,14 +464,14 @@ body{
     font-size: 14px;
     color: black;
     font-family: Arial, "Helvetica Neue", Helvetica, sans-serif;
-    padding-top: 5px;
+    padding-top: 6px;
     padding-left: 147px;
     font-weight: bold;
 }
 
 .sec2b h5{
     font-size: 14px;
-    color: lightgrey;
+    color: grey;
     font-family: Arial, "Helvetica Neue", Helvetica, sans-serif;
     padding-top: 1px;
     font-weight:bold;
@@ -471,18 +479,19 @@ body{
 
 .sec2c{
     display: flex;
-    width: 280px;
+    width: 290px;
     color:  hsl(0, 0%, 100%);
     margin-bottom: 20px;
     margin-left: 25px;
-    height: 8vh;
+    height: 8.5vh;
     border-radius: 10px;
+    cursor: pointer;
 }
 
 .sec2c img{
     padding-right: 2px;
     height: 4vh;
-    padding-top: 15px;
+    padding-top: 17px;
 }
 
 .sec2c h3{
@@ -503,7 +512,7 @@ body{
 
 .sec2c h5{
     font-size: 14px;
-    color: lightgrey;
+    color: grey;
     font-family: Arial, "Helvetica Neue", Helvetica, sans-serif;
     padding-top: 1px;
     font-weight:bold;
@@ -511,18 +520,19 @@ body{
 
 .sec2d{
     display: flex;
-    width: 280px;
+    width: 290px;
     color:  hsl(0, 0%, 100%);
     margin-bottom: 20px;
     margin-left: 25px;
-    height: 8vh;
+    height: 8.5vh;
     border-radius: 10px;
+    cursor: pointer;
 }
 
 .sec2d img{
     padding-right: 2px;
     height: 4vh;
-    padding-top: 17px;
+    padding-top: 19px;
 }
 
 .sec2d h3{
@@ -543,7 +553,7 @@ body{
 
 .sec2d h5{
     font-size: 14px;
-    color: lightgrey;
+    color: grey;
     font-family: Arial, "Helvetica Neue", Helvetica, sans-serif;
     padding-top: 1px;
     font-weight:bold;
@@ -554,12 +564,20 @@ body{
     margin-left: 25px;
     margin-top: 50px;
     color: white;
-    height: 7vh;
+    height: 8vh;
     font-family: Arial, "Helvetica Neue", Helvetica, sans-serif;
     font-size: 18px;
     background-color:  hsl(224, 30%, 27%);
     border-radius: 20px;
     border: 1px solid  hsl(224, 30%, 27%);
+    cursor: pointer;
 }
 
+.attribution{
+font-size: 12px;
+}
+
+.attribution a{
+    font-size: 14px;
+}
 }
